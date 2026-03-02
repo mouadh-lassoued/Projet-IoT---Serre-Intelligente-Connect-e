@@ -39,7 +39,17 @@ Le système suit une architecture en 3 couches :
 │ • Alertes │
 │ • Historique │
 └─────────────────────┬───────────────────────────────────┘
+
+
+
+
+
 │ (Subscribe/Publish)
+
+
+
+
+
 ┌─────────────────────┴───────────────────────────────────┐
 │ COUCHE EDGE (Contrôleur Central) │
 │ • Agrégation données │
@@ -47,7 +57,17 @@ Le système suit une architecture en 3 couches :
 │ • Publication commandes │
 │ • Logging │
 └─────────────────────┬───────────────────────────────────┘
+
+
+
+
 │ (MQTT Broker)
+
+
+
+
+
+
 ┌──────────┴──────────┐
 ↓ ↓
 ┌──────────────────┐ ┌──────────────────┐
@@ -59,7 +79,16 @@ Le système suit une architecture en 3 couches :
 │ • Niveau eau │ │ │
 └──────────────────┘ └──────────────────┘
 
+
+
+
+
+
 ## 📦 Prérequis
+
+
+
+
 
 - **Python** 3.8 ou supérieur
 - **Mosquitto** (broker MQTT)
